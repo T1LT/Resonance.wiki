@@ -1,4 +1,4 @@
-## Welcome to the Resonance wiki!
+### Welcome to the Resonance wiki!
 
 ## Resonance Design Documents
 

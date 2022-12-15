@@ -1,6 +1,8 @@
-Welcome to the Resonance wiki!
+## Welcome to the Resonance wiki!
 
-[Live Link]()
+## Resonance Design Documents
+
+[Resonance Live Link]()
 
 * [Features List](Features-List)
 * [Schema](Schema)

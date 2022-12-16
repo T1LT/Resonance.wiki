@@ -27,3 +27,31 @@
 
 * `server name` is unique
 * `owner_id` references the `users` table
+
+### `channels` table
+
+| Column Name    | Data Type | Constraints                  |
+|----------------|-----------|------------------------------|
+| `id`           | integer   | primary key, not null        |
+| `channel_name` | string    | not null                     |
+| `server_id`    | integer   | foreign key, index, not null |
+| `created_at`   | datetime  | not null                     |
+| `updated_at`   | datetime  | not null                     |
+
+* `server_id` references the `servers` table
+
+### `messages` table
+
+| Column Name  | Data Type | Constraints                  |
+|--------------|-----------|------------------------------|
+| `id`         | integer   | primary key, not null        |
+| `sender_id`  | integer   | foreign key, index, not null |
+| `channel_id` | integer   | foreign key, index, not null |
+| `body`       | text      | not null                     |
+| `parent_id`  | integer   | foreign key, index           |
+| `created_at` | datetime  | not null                     |
+| `updated_at` | datetime  | not null                     |
+
+* `sender_id` references the `users` table
+* `channel_id` references the `channels` table
+* `parent_id` references the `messages` table

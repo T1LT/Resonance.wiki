@@ -11,7 +11,9 @@
 | `created at`      | datetime  | not null                |
 | `updated at`      | datetime  | not null                |
 
-combination of `username` and `tag` is unique, `email` and `session token` have a unique constraint, and `password` has a minimum length of 8 characters.
+* combination of `username` and `tag` is unique
+* `email` and `session token` have a unique constraint
+* `password` has a minimum length of 8 characters.
 
 ### `servers` table
 
@@ -23,4 +25,5 @@ combination of `username` and `tag` is unique, `email` and `session token` have 
 | `created_at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
 
-`server name` is unique, `owner_id` references the `users` table
+* `server name` is unique
+* `owner_id` references the `users` table

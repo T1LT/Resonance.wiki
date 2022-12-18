@@ -1,5 +1,6 @@
 ```javascript
 {
+  entities: {
     users: {
       1: {
         id: 1,
@@ -100,6 +101,15 @@
         parent_id: 1
       },
     }
+  },
+
+  ui: {
+    loading: false
+  },
+
+  errors: {
+    signup: ["Password must be 8 characters or more"]
+  },
 
   session: {
     current_user_id: 1

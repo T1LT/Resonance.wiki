@@ -1,4 +1,20 @@
 # Frontend Routes
 * `/`
-- `homepage`
-* 
+    * `homepage`
+* `/signin`
+    * `UserForm`
+* `/signup`
+    * `UserForm`
+* `/home`
+    * `ServerIndex`
+* `/servers/new`
+    * `ServerForm`
+* `/servers/:server_id/edit`
+    * `ServerForm`
+* `/servers/:server_name`
+    * `ChannelIndex`
+    * `MessageIndex`
+* `/channels/new`
+    * `ChannelForm`
+* `/channels/:channel_id/edit`
+    * `ChannelForm`

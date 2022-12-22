@@ -27,7 +27,6 @@
 * **`DELETE /api/messages/:message_id`** - delete a message
 
 ### friendships
-* **`GET /api/friendships`** - get all friends of current user
 * **`POST /api/friendships`** - create a new friendship
 * **`DELETE /api/friendships/:id`** - delete a friendship
 

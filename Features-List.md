@@ -19,4 +19,8 @@
 * Users can edit messages they sent
 * Users can delete the messages they sent
 
-### 6. Production README (01/10/2023, 0.5 day)
+### 6. Friendship Create, Delete (01/10/2023, 2 days)
+* Users can add other users as friends
+* Users can remove other users as friends
+
+### 7. Production README (01/10/2023, 0.5 day)

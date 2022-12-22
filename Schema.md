@@ -41,6 +41,9 @@
 | `updated_at`   | datetime  | not null                     |
 
 * `server_id` references the `servers` table
+* `type` can be public or private
+* `type` public means that it belongs to a server
+* `type` private means that it is a direct messages channel
 
 ### `messages` table
 

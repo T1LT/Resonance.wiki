@@ -35,7 +35,8 @@
 |----------------|-----------|------------------------------|
 | `id`           | integer   | primary key, not null        |
 | `channel_name` | string    | not null                     |
-| `server_id`    | integer   | foreign key, index, not null |
+| `server_id`    | integer   | foreign key, index.          |
+| `type`         | string    | not null                     |
 | `created_at`   | datetime  | not null                     |
 | `updated_at`   | datetime  | not null                     |
 

@@ -88,3 +88,4 @@
 
 * `user1_id` and `user2_id` reference the `users` table
 * `status` can be either `"pending"` or `"friends"`
+* `status` defaults to `"pending"`

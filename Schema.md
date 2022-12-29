@@ -82,7 +82,7 @@
 | `id`         | integer   | primary key, not null        |
 | `user1_id`   | integer   | foreign key, index, not null |
 | `user2_id`   | integer   | foreign key, index, not null |
-| `status`     | string    | not null                     |
+| `status`     | string    | not null, default: pending   |
 | `created_at` | datetime  | not null                     |
 | `updated_at` | datetime  | not null                     |
 

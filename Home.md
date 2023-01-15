@@ -2,7 +2,7 @@
 
 ## Resonance Design Documents
 
-[Resonance Live Link]()
+[Resonance Live Link](https://resonance-jzh3.onrender.com/)
 
 * [Features List](Features-List)
 * [Schema](Schema)
